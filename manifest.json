@@ -2,14 +2,19 @@
 {
   "manifest_version": 3,
   "name": "VerbaShot",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Screenshot assistant for Localization QA.",
   "permissions": [
     "activeTab",
-    "downloads"
+    "downloads",
+    "scripting",
+    "offscreen"
   ],
   "action": {
     "default_popup": "src/popup.html",
     "default_title": "VerbaShot"
+  },
+  "background": {
+    "service_worker": "src/background.js"
   }
 }
